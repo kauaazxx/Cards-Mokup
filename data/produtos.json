@@ -1,0 +1,82 @@
+[
+    {
+        "id":1,
+        "nome":"Camiseta regata",
+        "descricao":"Camiseta regata masculino",
+        "preco":38.9,
+        "quantidade":10,
+        "img":""
+    },
+    {
+        "id":2,
+        "nome":"Bermuda Jeans",
+        "descricao":"Bermuda Jeans Masculina Preta",
+        "preco":59.9,
+        "quantidade":5,
+         "img":""
+    },
+    {
+        "id":3,
+        "nome":"Top",
+        "descricao":"Top feminino para atividades fisícas",
+        "preco":23.5,
+        "quantidade":15,
+         "img":""
+    },
+    {
+        "id":4,
+        "nome":"Cueca Boxer",
+        "descricao":"Cueca Boxer Masculino Variadas",
+        "preco":12.2,
+        "quantidade":40,
+         "img":"https://images.tcdn.com.br/img/img_prod/686772/kit_10_cuecas_boxer_de_algodao_com_elastano_65_1_71c625b14d8a2267ebf5fa1db322867d.jpg"
+    },
+    {
+        "id":5,
+        "nome":"Meia",
+        "descricao":"Meia Unissex preta, branca e cinza",
+        "preco":4.9,
+        "quantidade":80,
+         "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrJ_tnAjWfePTa_keKTW6rL7nDMcYeY3yBbA&s"
+    },
+    {
+        "id":6,
+        "nome":"Calca Leggin",
+        "descricao":"Calca Leggin Feminina",
+        "preco":34.5,
+        "quantidade":20,
+         "img":"https://img.lojasrenner.com.br/item/535485067/original/12.jpg"
+    },
+    {
+        "id":7,
+        "nome":"Camiseta de Time",
+        "descricao":"Camiseta de Time Variadas",
+        "preco":109.9,
+        "quantidade":25,
+         "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZnpEwwKDK3If0OVOTuBnVUsBu0AOEgF6xXQ&s"
+    },
+    {
+        "id":8,
+        "nome":"Blusa Moleton",
+        "descricao":"Blusa Moleton Unissex, Cores Variadas",
+        "preco":89.9,
+        "quantidade":12,
+         "img":"https://static.zattini.com.br/produtos/kit-2-blusa-moletom-canguru-com-capuz-liso-sem-estampa-unissex-feminino-masculino-adulto-blusas/93/46D-0112-793/46D-0112-793_zoom1.jpg?ts=1714122547&ims=544x"
+    },
+    {
+        "id":9,
+        "nome":"Tenis Esportivo",
+        "descricao":"Tenis Esportivo Unissex",
+        "preco":220.5,
+        "quantidade":8,
+         "img":"https://static.dafiti.com.br/p/Nine4-T%C3%AAnis-Esportivo-Feminino-Casual-Fitness-Academia-Dia-a-dia-Preto-3131-66584541-1-zoom.jpg"
+    },
+    {
+        "id":10,
+        "nome":"Camiseta Polo",
+        "descricao":"Camiseta Polo Masculina",
+        "preco":29.9,
+        "quantidade":15,
+         "img":"https://cf.shopee.com.br/file/c8a6d118b8ec1a670a5591c48d47b5cf"
+    }
+]
